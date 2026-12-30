@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>    <meta charset="UTF-8">    <meta name="viewport"          content="width=device-width, initial-scale=1.0">
+
+    <title>My Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculator">
+
+        <h2>My Calculator</h2>
+      <button id="themeToggle">
+    Switch to Light Mode
+      </button>
+      
+        <input            type="text"
+            id="display"
+            value="0"
+            readonly
+        >
+
+        <div class="buttons">
+
+    <!-- CLEAR AND OPERATORS -->
+    <div class="top-buttons">
+    <button class="clear" type="button">C</button>
+    <button class="delete" type="button">⌫</button>
+    <button type="button">e</button>
+    <button type="button">n!</button>
+    </div>
+
+    <!-- SCIENTIFIC BUTTONS -->
+    <div class="scientific-buttons">
+        <button type="button">sin</button>
+        <button type="button">cos</button>
+        <button type="button">tan</button>
+        <button type="button">log</button>
+        <button type="button">ln</button>
+        <button type="button">π</button>
+        <button type="button">^</button>
+        <button type="button">(</button>
+        <button type="button">)</button>
+        <button type="button">%</button>
+        <button type="button">√</button>
+        <button type="button">x²</button>
+        <button type="button">+/−</button>
+      <button type="button">1/x</button>
+<button class="operator" type="button">×</button>
+<button class="operator" type="button">÷</button>
+    </div>
+
+    <!-- MAIN NUMBER BUTTONS -->
+    <div class="number-buttons">
+
+        <button type="button">7</button>
+        <button type="button">8</button>
+        <button type="button">9</button>
+        <button class="operator" type="button">−</button>
+
+        <button type="button">4</button>
+        <button type="button">5</button>
+        <button type="button">6</button>
+        <button class="operator" type="button">+</button>
+
+        <button type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button class="equals" type="button">=</button>
+
+        <button class="zero" type="button">0</button>
+        <button type="button">.</button>
+
+    </div>
+
+</div>
+      
+      <div class="history">
+    <h2>Calculation History</h2>
+    <ul id="historyList"></ul>
+      </div>    
+      <button id="clearHistory">Clear History</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
